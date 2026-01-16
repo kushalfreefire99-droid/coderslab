@@ -1,0 +1,7 @@
+name: DonutsShop
+version: 1.0.0
+main: com.example.donutsshop.DonutsShop
+api-version: '1.21'
+description: Built by Seazon - Join our Discord at https://discord.gg/rx3H3m39AX
+author: Seazon
+website: https://discord.gg/rx3H3m39AX
